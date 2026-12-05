@@ -15,8 +15,11 @@
 - [**Credits**](#credits)
 
 ## Act 1: Introduction
+**The Seed of Light Project** is a Project Moon inspired tabletop roleplaying game! This game system is heavily inspired by the ProjectMoon TTRPG Community rulesset. You are encouraged to check that out and support its contributors, found in the [Credits](#credits). 
+
 
 ## Act 2: Characters
+> A **Character** is the medium in which a player explores and interacts with the City. Players create one full character including an Augment, Weapon(s), Armor, and more as defined in this document.
 
 ### Resources
 > Charcters maintain various **Resources** as a means to interact with their environment. Actions and stimuli can affect a character's Resources. 
