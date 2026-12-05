@@ -78,14 +78,27 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 - **Insight**
     > Perception **Story Rolls** are increased by a character's Insight.
 
-- **Other**
-    > Other
+- **Thievery**
+    > Stealth and Slight of Hand **Story Rolls** are incrased increased by a character's Thievery.
 
-- **Placeholder**
-    > Placeholder
+- **Endurance**
+    > Endurance **Story Rolls** are increased by a character's Endurance
+
+- **Intelligence**
+    > Recalling Information **Story Rolls** are increased by a character's Intelligence
+
+- **Charisma**
+    > Charm **Story Rolls** are increased by a character's Charisma
+
+- **Medicine**
+    > Recover **Story Rolls** are increased by a character's Medicine
+
+- **Smithing**
+    > Equipment Crafting, Upgrading, and Repairing **Story Rolls** are increased by a character's Smithing
+
 
 ### Proficiencies
-> **Proficiencies** define unique abilities that are obtainable every time the character Ranks Up. When a character Ranks Up, they choose 2 Proficiencies to permanently gain. To choose a Proficiency, the character must meet the minimum Stat requirements.
+> **Proficiencies** define unique abilities that are obtainable every time the character Ranks Up. When a character Ranks Up, they choose 2 Proficiencies to permanently gain. To choose a Proficiency, the character must meet the minimum Stat requirements. For more information on Proficiencies, check out [Proficiencies](Effects_Passives_Proficiencies.md#act-4-proficiencies)
 
 ### Augments
 > **Augments** allow you to slot **Passives** that affect both combat and exploration. These are unique modifications or additions to a character. Augments allow you to customize your character, and you are encouraged to work with your Game Master to create a unique Augment for your gameplay, appearance, and story. 
@@ -473,7 +486,7 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 > When a character's Stagger Resist hits 0, they become **Staggered**. While Staggered, all of their resistances are temporarily set to 2x, Fatal, until they recover from Stagger. Characters also cannot act in any way while Staggered: they cannot use Pages, move or perform any actions. Characters recover from Stagger after 2 upkeeps have passed. So, if a character is staggered, they will pass through their next turn, and then recover on the upkeep of the 2nd turn after.
 
 ### Knocked Out
-> When a player's character's health reaches 0, they are **Knocked Out**. Another character can make a **Temperance** Story Roll to recover a character. This requires a result of **12** or more to succeed. Subsequent rolls get `+X`, where `X` is the number of failed attempts. When a character is recovered from a Knock Out state, they recover 25% Health or `(Max Health/4) Rounded Down`, `3 + Prudence` Sanity and fully recover their Stagger Resist. The character who recovered the Knocked Out character also recovers `3 + Prudence` Sanity. After three upkeeps have passed without being recovered, the character is considered Dead. Characters can still slot Combat Pages against the Knocked Out character. When the Page resolves, it does not deal any damage or apply any affects to the Knocked Out character. However, all dice are still resolved top to bottom as normal (Defensive Dice become Counter Dice as normal). If the page contained at least 1 Offensive Dice, the Knock Out upkeep counter is reduced by 1 turn. 
+> When a player's character's health reaches 0, they are **Knocked Out**. Another character can make a **Medicine** Story Roll to Recover a character. This requires a result of **12** or more to succeed. Subsequent rolls get `+X`, where `X` is the number of failed attempts. When a character is Recovered from a Knock Out state, they recover 25% Health or `(Max Health/4) Rounded Down`, `3 + Prudence` Sanity and fully recover their Stagger Resist. The character who recovered the Knocked Out character also recovers `3 + Prudence` Sanity. After three upkeeps have passed without being recovered, the character is considered Dead. Characters can still slot Combat Pages against the Knocked Out character. When the Page resolves, it does not deal any damage or apply any affects to the Knocked Out character. However, all dice are still resolved top to bottom as normal (Defensive Dice become Counter Dice as normal). If the page contained at least 1 Offensive Dice, the Knock Out upkeep counter is reduced by 1 turn. 
 
 ### End of Combat
 > When combat has ended, fully recover all Light and Stagger Resist to every character. Characters then recover `3 + Prudence` Sanity. Any Panicked characters recover from Panic and any Staggered characters recover from Stagger. Any characters in a Knocked Out state are recovered.
