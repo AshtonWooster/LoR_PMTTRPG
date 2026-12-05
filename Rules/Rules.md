@@ -119,7 +119,7 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 > **Melee Pages** can be used against a target who is within the **Weapon Range**. When clashing against a **Ranged Page**, on **Offensive Dice** **Clash Win**, the Dice is not resolved and does not deal damage, instead it is moved to the bottom of the Page.
 
 #### Ranged Pages
-> **Ranged Pages** can be used against a target within the **Weapon Range**. When clashing against a Melee Page outside of the target's Weapon Range on **Clash Lose** against a **Defensive Dice** the character takes no Stagger Damage. If no **Offensive Dice** remain on the character's Ranged Page and the character is outside the target's Weapon Range, all Offensive Dice on the target's page converted to **Counter Dice**.
+> **Ranged Pages** can be used against a target within the **Weapon Range**. When clashing against a Melee Page outside of the target's Weapon Range on **Clash Lose** against a **Defensive Dice** the character takes no Stagger Damage. If no **Offensive Dice** remain on the character's Ranged Page and the character is outside the target's Weapon Range, all Offensive Dice on the target's page are converted to **Counter Dice**.
 
 #### Mass Attack Pages
 > **Mass Attack Pages** can be used against a number of targets within the **Weapon Range**. The character may choose which Speed Dice of the targets are selected for targetting. When Clashing against a Mass Attack Page, Counter Dice are kept, but not rolled against Mass Attacks. Mass Attack Pages by default, have the same range as their Weapon.
@@ -179,13 +179,13 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 > **Combat Pages** are pages derived from your current **Weapons**. Equipment bring at least one **Basic Page**, and can include more **Special Pages**.
 
 ### Tools
-> **Tools** are pages derived from items in your **Inventory**. Some tools are reusable, while others' pages are consumed upon use.
+> **Tools** are pages derived from items in your **Inventory**. Some tools are reusable, while others' pages are consumed upon use. Some Tools may be Instant Pages, require Light to be used, or have other requirements. These are added to your Auxillary Deck.
 
 ### Abilities
-> **Abilities** are pages derived from **Augments** or your currently equipped **Trinket**.
+> **Abilities** are pages derived from **Augments** or your currently equipped **Trinket**. Like Tools, Abilities may be Instant Pages, require Light to be used, or have other requirements. These are added to your Auxillary Deck.
 
 ### E.G.O. Pages
-> **E.G.O. Pages** act as combat pages, accessible through character progression. These are unique pages to the character.
+> **E.G.O. Pages** act as unique Pages, accessible through character progression. The aquisition of an E.G.O. Page is determined by the GM, usually at a particularly tense moment or battle. So, players should have E.G.O. Pages designed and ready for when a GM allows them to unlock it. The creation of E.G.O. Pages are also determined by the GM. It is recommended to follow the Special Page creation process with 50% more Page Points and a unique Page Passive for each E.G.O. Page. By default, E.G.O. Pages can be used only once per combat, and are only accessible by first meeting a condition in combat. This condition, again, is decided by an agreement between the player and GM. Example conditions: *Below 50% Health*, *Being at a certain high or low Sanity*, *An Ally being Knocked Out*, *Being Knocked Out*, *Knocking Out an enemy*, etc. Be creative! This is a very freeform part of the character creation, and both the players and GM are encouraged to heavily customize these.
 
 ## Act 4: Equipment
 > **Equipment** grants the Pages that constitute a character's Deck. A piece of equipment falls into one of either two categories: **Weapons** or **Armors**. Each piece of equipment comes with at least one **Page** to use when in a character's **Deck** when equipped.
@@ -214,7 +214,7 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 
 **Ranged Weapon Properties**
 
-> Ranged Weapons allow the character to build Ranged pages. 
+> Ranged Weapons allow the character to build Ranged pages. They also require Ammo to be used effectively. GMs are encouraged to provide some Ammo to characters who choose to start with a Ranged Weapon. If a character uses a Ranged Weapon without Ammo, their Weapon's Range is reduced to 1 and their Dice suffer **Disadvantage** with every roll.
 
 - **Low Caliber**
     - 6 Range
@@ -301,7 +301,7 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 | ----------- | ----------- |
 | **9** | 4 |
 | **8** | 6 |
-| **7** | 8 
+| **7** | 8 |
 | **6** | 10 |
 | **5** | 12 |
 | **4** | 14 |
@@ -312,12 +312,12 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 ### Step 4: Creating an Augment
 > Your Augment allows you to create a unique style of gameplay for your character. You can assign Passives based on the character's starting Rank up to the maximum Passive Costs defined in the table below. There are examples available, but you are encouraged to work with your Game Master to create unique Augment Passives for your build.
 
-#### Max Costs Table
+#### Augment Max Costs Table
 | Rank | Max Cost |
 | ----------- | ----------- |
 | **9** | 4 |
 | **8** | 6 |
-| **7** | 8 
+| **7** | 8 |
 | **6** | 10 |
 | **5** | 12 |
 | **4** | 14 |
@@ -328,7 +328,7 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 ### Step 5: Crafting Weapons and Armor 
 > When creating Weapons or Armor, you are encouraged to work with your Game Master to ensure that it is balanced for the expectations of the campaign. You are encouraged to start with weaker versions of your ideal starting Equipment to leave room for upgrades and customization in the future. First, assign Passives to the maximum Passive Costs defined in the table below. Then, you will work with your Game Master to assign Basic Pages and Special Pages for each Weapon. 
 
-#### Max Costs Table
+#### Equipment Max Costs Table
 | Rank | Max Cost |
 | ----------- | ----------- |
 | **9** | 2 |
@@ -415,7 +415,7 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 > An **Item** is a Material, Ammo, or story piece created by the Game Master. These, by default, take up one Slot can be **Stacking** or **Non-stacking** Items. Stacking Items can hold multiple of the same Item in the same Slot, up to a specified maximum count. Non-stacking Items, on the otherhand must each have their own unique Slot to hold multiple in your Inventory.
 
 #### Trinket
-> A **Trinket** is a unique type of Item, these are only active when equipped into the character's **Trinket Slot**. Trinkets provide special benefits when active. 
+> A **Trinket** is a unique type of Item, these are only active when equipped into the character's **Trinket Slot**. Trinkets provide special benefits when active. For examples of Trinkets, see [Trinkets](Items_Trinkets.md#act-3-Trinkets).
 
 #### Trinket Slot
 > By default, characters have one **Trinket Slot**, which can hold and activate one Trinket. 
@@ -451,6 +451,7 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 > When a character **Discards** a Page, move the page to the top of their **Discard Pile**, face up. 
 
 ## Act 8: Combat
+> In the City, many encounters or negotiations often end in **Combat**. For GMs creating Combat encounters, it is recommended to check out [This Guide](../GM_Resources/GM_Enemy_Creation.md) for tips on Enemy creation.
 
 ### Combat Start
 > On **Combat Start**, all characters roll a `d6 + Justice` to determine **Speed**. Turn order then goes from highest to lowest Speed rolls. Ties go to the players first, then ties between players are decided between the players. Other ties are determined by the Game Master. Each character fully recovers their Light and draws `3` Pages.
@@ -468,7 +469,7 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 > After resolving all Effects and Passives in the Upkeep phase, the character's turn phase moves to the **Combat Action** phase. Here, characters can choose any number of available **Combat Actions** to perform a turn.
 
 - **Movement:**
-    > Every turn a character gets a number of **Movement Points** (`3 + (Justice/2 Rounded Down)`), increased by their Justice and Passives. Characters cannot spend any Movement Points while they are the target of an enemy attack, unless the attack is a Mass Attack. Characters can move tiles in any direction equal to the number of Movement Points expended for this Action. 
+    > Every turn a character gets a number of **Movement Points** (`3 + (Justice/2 Rounded Down)`), which can also be increased through Passives or Proficiencies. Characters cannot spend any Movement Points while they are the target of an enemy attack, unless the attack is a Mass Attack. Characters can move tiles in any direction equal to the number of Movement Points expended for this Action. 
 
 - **Use a Combat Page**
     > To use a **Combat Page**, a character must pay Light equal to the Cost of the page. After a character pays the Cost of the Page, the Page is **Slotted** into the chosen Dice Slot against a chosen target until it is resolved.
@@ -476,17 +477,23 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 - **Use an Auxillary Page**
     > Unlike Combat Pages, characters have full access to the Auxillary Deck from the start of combat, unless stated otherwise by the Game Master. After using an **Auxillary Page**, the page is removed from the Auxillary Deck until the end of combat, unless stated otherwise on the Page.
 
+#### Non-Lethal Blow
+> When slotting a Page that targets another character, a character may choose to make a **Non-Lethal Blow** to avoid killing the target. In this case, all Dice on the Page are rolled with disadvantage. If the target's Health is reduced to 0 by the result of a Non-Lethal Blow, they are not killed. Instead, they are knocked Unconscious for the remainder of Combat. When knocked Unconscious, if it is currently that character's turn, it is immedietly ended. Then, they are removed from combat. Any other Pages slotted against or by the Unconscious character are Negated.
+
 #### Endstep
 > When a character is ready to pass their turn, their turn phase moves into the **Endstep**. During the Endstep, all Effects and Passives that activate at this time are resolved in the order chosen by the character.
 
+### Rounds
+> A **Round** passes every time all combatants' turns have passed. After the Round passes, all Effects and Passives that activate at this time are resolved, with the player party's resolving first in the order chosen by the party, then enemies in the order chosen by the GM. Then, the turn order continues by wrapping back to the first character's turn and continuing as usual. It is important to note that turn order does not change as Rounds pass.
+
 ### Cover
-> When a character is in **Cover**, the strength of ranged pages are reduced depending on the amount of Cover, determined by the Game Master. When a character attempts to move into Cover, while a Ranged Page is slotted against the character, the character who has slotted the Page has the choice to instantly resolve the Page. 
+> When a character is in **Cover**, the strength of ranged pages are reduced depending on the amount of Cover, determined by the Game Master. When a character attempts to move into Cover, while a Ranged Page is slotted against the character, the attacker has the choice to instantly resolve the Page. If the attacher chooses not to resolve the Page, the effects of Cover will apply to the Page, unless the targetted character moves out of Cover before the Page resolves.
 
 #### Partial Cover
-> For a character to be in **Partial Cover**, they must have at least 50% of their body covered by an appropriate external source, such as a residential wall or pillar. While a character is in the effects of Partial Cover, Ranged Pages get `Final Power - 2` against the character. Final Power cannot drop below 1 by the effects of Partial Cover.
+> For a character to be in **Partial Cover**, the GM determines if the character has at least 50% of their body covered by an appropriate external source, such as a residential wall or pillar. While a character is in the effects of Partial Cover, Ranged Pages get `Final Power - 2` against the character. Final Power cannot drop below 1 by the effects of Partial Cover.
 
 #### Full Cover
-> For a character to be in **Full Cover**, they must be completely covered by an appropriate external source. While a character is in the effects of Full Cover, Ranged Pages cannot be targetted against the character.
+> For a character to be in **Full Cover**, the GM determines if the character is completely covered by an appropriate external source. While a character is in the effects of Full Cover, Ranged Pages cannot be targetted against the character. If resolving a pre-slotted Page against a target who is now in Full Cover, the Page is Negated, but Counter Dice are kept.
 
 ### Panic
 > When a character reaches their minimum Sanity value, they enter **Panic** until 3 upkeeps have passed. When entering Panic, a character rolls a `d4` to determine their Panic Type. A character can be forcefully recovered from Panic when another character succeeds on a Prudence Story Roll. The result must be **12** or greater to succeed. On failure, subsequent attempts to recover the same character get `+X` to their roll, where `X` is the number of failed attempts. The character is then under the effects of the rolled Panic Type until they naturally recover after 3 upkeeps or are recovered by another character. When a character recovers from Panic, their Sanity is set to 0.
@@ -505,15 +512,19 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
     > The Character cannot use Auxillary Pages.
 
 ### Staggered
-> When a character's Stagger Resist hits 0, they become **Staggered**. While Staggered, all of their resistances are temporarily set to 2x, Fatal, until they recover from Stagger. Characters also cannot act in any way while Staggered: they cannot use Pages, move or perform any actions. Characters recover from Stagger after 2 upkeeps have passed. So, if a character is staggered, they will pass through their next turn, and then recover on the upkeep of the 2nd turn after.
+> When a character's Stagger Resist hits 0, they become **Staggered**. While Staggered, all of their resistances are temporarily set to 2x, Fatal, until they recover from Stagger. Characters also cannot act in any way while Staggered: they cannot use Pages, move or perform any actions. Characters recover from Stagger after 2 upkeeps have passed. So, if a character is staggered, they will pass through their next turn, and then recover on the upkeep of the 2nd turn after. When a character recovers from Stagger, their Stagger Resist is returned to the maximum value.
 
 ### Knocked Out
-> When a player's character's health reaches 0, they are **Knocked Out**. Another character can make a **Medicine** Story Roll to Recover a character. This requires a result of **12** or more to succeed. Subsequent rolls get `+X`, where `X` is the number of failed attempts. When a character is Recovered from a Knock Out state, they recover 25% Health or `(Max Health/4) Rounded Down`, `3 + Prudence` Sanity and fully recover their Stagger Resist. The character who recovered the Knocked Out character also recovers `3 + Prudence` Sanity. After three upkeeps have passed without being recovered, the character is considered Dead. Characters can still slot Combat Pages against the Knocked Out character. When the Page resolves, it does not deal any damage or apply any affects to the Knocked Out character. However, all dice are still resolved top to bottom as normal (Defensive Dice become Counter Dice as normal). If the page contained at least 1 Offensive Dice, the Knock Out upkeep counter is reduced by 1 turn. 
+> When a player's character's health reaches 0, they are **Knocked Out**. Another character can make a **Medicine** Story Roll to Recover a character. This requires a result of **12** or more to succeed. Subsequent rolls get `+X`, where `X` is the number of failed attempts. When a character is Recovered from a Knock Out state, their Health is recovered to 25% rounded up, `3 + Prudence` Sanity and fully recover their Stagger Resist. The character who recovered the Knocked Out character also recovers `3 + Prudence` Sanity. After three upkeeps have passed without being recovered, the character is considered Dead. Characters can still slot Combat Pages against the Knocked Out character. When the Page resolves, it does not deal any damage or apply any affects to the Knocked Out character. However, all dice are still resolved top to bottom as normal (Defensive Dice become Counter Dice as normal). If the page contained at least 1 Offensive Dice, the Knock Out upkeep counter is reduced by 1 turn. It is important to note that non-player characters are instantly considered Dead when Knocked Out, so players are encouraged to remember that they can perform a Non-lethal Blow to avoid killing the target.
+
+### Joining Mid-Combat
+> In the event that a character or enemy joins in the middle of combat, they must wait until the end of the Round. Then, their speed is rolled and they are added to the turn order. Then, play continues as normal. It is encouraged that GMs place the character or enemy at wherever makes sense for them to enter from.
 
 ### End of Combat
 > When combat has ended, fully recover all Light and Stagger Resist to every character. Characters then recover `3 + Prudence` Sanity. Any Panicked characters recover from Panic and any Staggered characters recover from Stagger. Any characters in a Knocked Out state are recovered.
 
 ## Act 9: Economy
+> In the City, residents use **Ahn** to negotiate, trade, and purchase items or services. GMs are encouraged to frequently reward Ahn to characters through finding them by searching in the map, winning Combat, pickpocketing, completing jobs, and more. GMs can then produce environments where characters can use their accumulated Ahn at appropriate locations to upgrade their gear, purchase items, or even hire help. Although these are not fixed costs, GMs are encouraged to consider placing costs using the charts below.
 
 ## Credits
 - **altidiya**: Member of the CR 2.0 Dev Team.
