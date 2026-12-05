@@ -122,19 +122,19 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 > **Ranged Pages** can be used against a target within the **Weapon Range**. When clashing against a Melee Page outside of the target's Weapon Range on **Clash Lose** against a **Defensive Dice** the character takes no Stagger Damage. If no **Offensive Dice** remain on the character's Ranged Page and the character is outside the target's Weapon Range, all Offensive Dice on the target's page converted to **Counter Dice**.
 
 #### Mass Attack Pages
-> **Mass Attack Pages** can be used against a number of targets within the **Weapon Range**. The character may choose which Speed Dice of the targets are selected for targetting. When Clashing against a Mass Attack Page, Counter Dice are kept, but not rolled against Mass Attacks. 
+> **Mass Attack Pages** can be used against a number of targets within the **Weapon Range**. The character may choose which Speed Dice of the targets are selected for targetting. When Clashing against a Mass Attack Page, Counter Dice are kept, but not rolled against Mass Attacks. Mass Attack Pages by default, have the same range as their Weapon.
 
 - **Summation**
     > To resolve a **Summation** Clash, the sum of all non-**Counter Dice**'s Final Powers on the character's Page is compared to the sum of all non-Counter dice's Final Powers on the target's Page, regardless of whether they were clashing with the Mass Attack or not. If the sum of the target's Dice is lower, all Dice on the target's page excluding Counter Dice are **Negated**. If the sum of the target's dice is equal to or higher, the target is not affected by the Mass Attack. Then, the Mass Attack Page is resolved as One Sided Attack against all remaining targets.
 
 - **Individual**
-    > To resolve an **Individual** Clash, resolve each Dice on the Mass Attack Page top to bottom. Each target also resolves their Dice, excluding **Counter Dice** top to bottom. Each target compares their Dice's Final power against the character's Mass Attack Dice's Final Power. If the target's Final Power is lower, the target's Dice is **Negated** and the character's Mass Attack Page's Dice is applied against the target. Repeat for all targets.
+    > To resolve an **Individual** Clash, resolve each Dice on the Mass Attack Page top to bottom. Each target also resolves their Dice, excluding **Counter Dice** top to bottom. Each target compares their Dice's Final power against the character's Mass Attack Dice's Final Power. If the target's Final Power is lower, the target's Dice is **Negated** and the character's Mass Attack Page's Dice is applied against the target. If the target has no more Dice to compare, they take the remaining attacks unopposed. Repeat for all targets.
 
 #### Instant Pages
-> When using an **Instant Page**, the Page is instantly resolved. Instant Pages cannot engage in Clashes. Instant Pages can be used on the character who uses it. Instant Pages can be Items, Proficiencies, or Passive Abilities. 
+> When using an **Instant Page**, the Page is instantly resolved. Instant Pages cannot engage in Clashes. Some Instant Pages have a range and need to target a character, while others will resolve without needing to choose a target. Instant Pages can be Items, Proficiencies, or Passive Abilities. 
 
 ### Page Clashing
-> When a character slots a Page against a Speed Dice that has a Page Slotted, these two pages engage in a **Clash**. When two Pages Clash, resolve each Page from top to bottom. The **Dice** on each Page engage in **Dice Clashes** until the Page is resolved. When clashing against a Mass Attack Page with more than 1 target, the Clash is not resolved until the start of the Mass Attack Page's Owner's turn.
+> When a character slots a Page against a Speed Dice that has a Page Slotted, these two pages engage in a **Clash**. When two Pages Clash, resolve each Page from top to bottom. The **Dice** on each Page engage in **Dice Clashes** until the Page is resolved. If one Page has more Dice than the other, the remaining Dice are resolved unopposed. When clashing against a Mass Attack Page with more than 1 target, the Clash is not resolved until the start of the Mass Attack Page's Owner's turn.
 
 ### Page Negating
 > When a Page is **Negated**, it is removed from the current clash and immedietly sent to the character's **Discard** without resolving any of the remaining Dice.
@@ -194,7 +194,7 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 > **Weapons** provide Combat Pages for the character to use throughout their journey. By default, characters have two hands and can equip up to two hands worth of weapons at a time. This can be increased through **Passives**. Weapons, too, can be modified with Passives.
 
 #### Creating a Weapon
-> When creating a Weapon, choose the **Weapon Range** (Melee or Ranged), **Weapon Property** and **Weapon Type**. These affect how the weapon can be used and give benefits. Melee Weapons cannot run Ranged Pages.
+> When creating a Weapon, choose the **Weapon Property**, **Weapon Type**, and **Offensive Type**. These affect how the weapon can be used and give benefits. Melee Weapons cannot run Ranged Pages. These also change the default Basic Pages that a Weapon has access to.
 
 **Melee Weapon Properties**
 
@@ -236,6 +236,9 @@ Sanity Formula: `15 + (10-Rank) + Prudence*2`
 - **Defensive**
   - Can Clash with any Attack that is targetting an allied character within your Weapon Range
 
+**Offensive Type**
+> A Weapon's Offensive Type affects what Damage Type the Weapon's Dice are. A Weapon's Dice can only have Damage Types that match the Weapon's Offensive Type. By default, all Weapons choose only one between: Slash, Pierce, and Blunt.
+
 ### Armor
 > **Armors** can be modified with **Passives** and set the base **Resistances** for a character. These determine how much damage a character takes to each of the three Damage Types.
 
@@ -266,8 +269,6 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 | 3 | `1` Endured | `1` Endured |
 | 2 | `2` Endured | `2` Endured |
 | 1 | `2` Endured, `1` Ineffective | `2` Endured, `1` Ineffective |
-
-### Creating Pages
 
 ## Act 5: Creating a Character
 > When creating a character, a player must consider the build, design, and story of their character. The customization may be limited or expanded by the Game Master, but in general new characters are composed of these pieces: Starting Rank, Primary Stats, Secondary Stats, Proficiencies, Augments, and Equipment.
@@ -325,7 +326,7 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 | **1** | 20 |
 
 ### Step 5: Crafting Weapons and Armor 
-> When creating Weapons or Armor, you are encouraged to work with your Game Master to ensure that it is balanced for the expectations of the campaign. You are encouraged to start with weaker versions of your ideal starting Equipment to leave room for upgrades and customization in the future. First, assign Passives to the maximum Passive Costs defined in the table below. Then, you will work with your Game Master to create Basic Pages and Special Pages for each Weapon. 
+> When creating Weapons or Armor, you are encouraged to work with your Game Master to ensure that it is balanced for the expectations of the campaign. You are encouraged to start with weaker versions of your ideal starting Equipment to leave room for upgrades and customization in the future. First, assign Passives to the maximum Passive Costs defined in the table below. Then, you will work with your Game Master to assign Basic Pages and Special Pages for each Weapon. 
 
 #### Max Costs Table
 | Rank | Max Cost |
@@ -368,16 +369,39 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 > **Decks** provide the method by which characters engage in combat and provide unique ways to interact with their environment. Characters have two decks available to them: **Combat Decks** and **Auxillary Decks**. The Combat Deck is only available during combat. Auxillary Decks are available at all times. 
 
 ### Combat Decks
-> **Combat Decks**, by default, consist of 12 pages from a character's Weapons. Characters can create this deck from any number of copies of their **Basic Pages** from currently equipped Weapons.Characters can also run unique, **Special Pages**, obtained from their equipment or modifying a Basic Page. While in **Combat**, the character's Combat Deck is shuffled, face down.
+> **Combat Decks**, by default, consist of 12 pages from a character's Weapons. Characters can create this deck from any number of copies of their **Basic Pages** from currently equipped Weapons. Characters can also run unique, **Special Pages**, obtained from their equipment or modifying a Basic Page. While in **Combat**, the character's Combat Deck is shuffled, face down.
 
 #### Basic Pages
-> Characters can copy and equip any number of a **Basic Page** into their Combat Deck. 
+> Characters can copy and equip any number of a **Basic Page** into their Combat Deck. These Basic Pages are chosen from their Weapon Type's template Pages, either Offensive or Defensive.
 
 #### Special Pages
 > Some Equipment may come with **Special Pages** by default. They can also be obtained by modifying a Basic Page, where a copy of the modification is added to the Equipment as a Special Page. 
 
-### Modifying Pages
-> To modify a page, characters must meet conditions defined by the Game Master. Characters may choose to modify an existing Basic Page or Special Page. When modifying a Basic Page, modifications are made to a copy of the original Basic Page. This modified copy is then added as a Special Page to the equipment.
+### Creating Special Pages
+> To create a Special Page for a Weapon, players choose a Basic Page on the weapon. To do this, GMs are encouraged to require a set of conditions, such as paying an amount of Ahn at a workshop. Then, they can create Dice, raise their maximum and minimum values, and assign Dice or Page Effects to this page. These modifications cost Page Points, specific to the edited Page. A Page gains more Page Points as the character and Weapon increase in Rank. Modifications can be stacked, but some may have a max amount of times the specific modification can be applied. When adding a new Dice, the Dice's base roll is determined by the character's Rank, found in the [table](#new-dice-base-rolls) below.
+
+Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
+
+#### Dice Modification Costs
+| Modification | Page Point Cost | Maximum |
+| ----------- | ----------- | ----------- |
+| **Increasing Dice Maximum** | 2 | 5 |
+| **Increasing Dice Minimum** (Also raises Maximum) | 4 | 5 |
+| **Adding N Dice** | `N(N+5)/2` | 3 |
+| **Slotting a Dice/Page Effect** | Effect Dependent | Effect Dependent |
+
+#### New Dice Base Rolls
+| Rank | Base Roll |
+| ----------- | ----------- |
+| **9** | 2-4 |
+| **8** | 2-5 |
+| **7** | 2-6 |
+| **6** | 3-6 |
+| **5** | 3-7 |
+| **4** | 3-8 |
+| **3** | 4-8 |
+| **2** | 4-9 |
+| **1** | 5-9 |
 
 ### Auxillary Deck
 > Each character's **Auxillary Deck** is made up of **Tools**, **Abilities**, and **E.G.O. Pages**. Pages from the Auxillary Deck can be used at any time, unless stated otherwise on the Page or by the Game Master.
@@ -416,8 +440,6 @@ All Outfits start with *Normal* Resistances, and then modify Resistances to fit 
 
 ### Resting
 > **Resting** occurs when a character is able to meet the following conditions for a period of time: out of combat and in shelter. While Resting, characters restore Health and Sanity. Additionally, characters can freely edit their deck, change weapons, and switch armors while resting. For every hour of rest characters recover `6 + (10-Rank)*2 + Fortitude*2` Health and `(10-Rank)*2 + Prudence` Sanity.
-
-### Deck Interactions
 
 #### Hand
 > Current Combat Pages available to the character are defined as being in the character's **Hand**. Characters can only slot Pages from their Hand. When a character draws a Page, it is added to their Hand.
