@@ -451,7 +451,10 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 > When a character **Draws** a Page, take one Page from the top of the character's Combat Deck and add it to the character's Hand. If a character's Combat Deck is empty, shuffle their **Discard Pile** face down to replenish their Combat Deck. If the Discard Pile is also empty, the chracter instead does not draw a Page.
 
 #### Discarding
-> When a character **Discards** a Page, move the page to the top of their **Discard Pile**, face up. 
+> When a character **Discards** a Page, move the page to the top of their **Discard Pile**, face up.
+
+#### Force Damage
+> When a character is pushed or otherwise moved into an immovable object such as a wall, they take **Force Damage** equal to the remaining forced movement. Each instance of Force Damage is calculated by rolling a d8. So, this damage is equal to `(Remaining movement) d8s` of Damage.
 
 ## Act 8: Combat
 > In the City, many encounters or negotiations often end in **Combat**. For GMs creating Combat encounters, it is recommended to check out [This Guide](../GM_Resources/GM_Enemy_Creation.md) for tips on Enemy creation.
@@ -482,6 +485,9 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 
 #### Non-Lethal Blow
 > When slotting a Page that targets another character, a character may choose to make a **Non-Lethal Blow** to avoid killing the target. In this case, all Dice on the Page are rolled with disadvantage. If the target's Health is reduced to 0 by the result of a Non-Lethal Blow, they are not killed. Instead, they are knocked Unconscious for the remainder of Combat. When knocked Unconscious, if it is currently that character's turn, it is immedietly ended. Then, they are removed from combat. Any other Pages slotted against or by the Unconscious character are Negated.
+
+#### Throwing a Weapon
+> A character can choose to throw their Weapon to make a Ranged attack. By choosing to throw their Weapon, their Page becomes Ranged and has disadvantage applied to the attack. The Page gains `Fortitude + Rank` range. After throwing their Weapon, any other Pages they have slotted using that Weapon is negated. Then, it lands on the adjancent square of the target closest to the attacker. Then, they cannot use any Pages from that Weapon until it is recovered. To recover a Weapon, a character must stand next to the tile where that Weapon landed and pick it up (this is free and can be performed only during the character's turn).
 
 #### Endstep
 > When a character is ready to pass their turn, their turn phase moves into the **Endstep**. During the Endstep, all Effects and Passives that activate at this time are resolved in the order chosen by the character.
