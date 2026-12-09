@@ -12,6 +12,12 @@ This ruleset is based off of the original Korean TTRPG project developed by hell
 This ruleset is intended to replace the combat and some aspects of the world from the original CR 3.0 ruleset to fit into a more LoR style of gameplay. 
 
 ## Credits
+
+### Seed of Light Project Team
+- liltdog9510: Member of the SoLP Dev Team.
+- soetri: Member of the SoLP Dev Team.
+
+### Community Rulebook Team
 - altidiya: Member of the CR 2.0 Dev Team.
 - arbitrary_crow_execution: Member of the CR 2.0/3.0 Dev Team.
 - beautifuldemise: Member of the CR 3.0 Dev Team and Roll20 Sheet Dev.
