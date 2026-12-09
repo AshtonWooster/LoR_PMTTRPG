@@ -536,26 +536,30 @@ Page Points Formula: `(10 - Character Rank)*2 + (10 - Weapon Rank) * (Light-1)`
 > In the City, residents use **Ahn** to negotiate, trade, and purchase items or services. GMs are encouraged to frequently reward Ahn to characters through finding them by searching in the map, winning Combat, pickpocketing, completing jobs, and more. GMs can then produce environments where characters can use their accumulated Ahn at appropriate locations to upgrade their gear, purchase items, or even hire help. Although these are not fixed costs, GMs are encouraged to consider placing costs using the charts below.
 
 ## Credits
-- **altidiya**: Member of the CR 2.0 Dev Team.
-- **arbitrary_crow_execution**: Member of the CR 2.0/3.0 Dev Team.
-- **beautifuldemise**: Member of the CR 3.0 Dev Team and Roll20 Sheet Dev.
-- **blossomingcrow**: Member of the CR 3.0 Dev Team.
-- **chromaticmuse**: Member of the CR 1.0 Dev Team.
-- **cowts**: Member of the CR 1.0/2.0 Dev Team, creator of the Google Sheet Version English to 1.3.
-- **derpete**: Member of the CR 1.0 Dev Team.
-- **enzo1770**: Member CR 1.0/2.0 Dev Team.
-- **fetlach**: Designer of the Community Rulebook logo.
-- **helloing0119**: Original creator of the Korean Rulebook [X link]
-- **kreif**: Member of the CR 2.0/3.0 Dev Team.
-- **liltdog9510**: Member of the LoR PMTTRPG and SoLP Dev Team
-- **mori____**: Member of the CR 2.0/3.0 Dev Team.
-- **nonamerce**: Member of the CR 3.0 Dev Team.
-- **punibird**: Translator from Korean to English of the Rulebook [X link] and Roll20 Sheet Dev
-- **saviorgaming**: Member of the CR 2.0/3.0 Dev Team.
-- **soetri**: Member of the LoR PMTTRPG and SoLP Dev Team.
-- **suleiman02**: Member of the CR 3.0 Dev Team.
-- **sky______**: Member of the CR 3.0 Dev Team.
-- **snarkmcclark**: Member of the CR 2.0/3.0 Dev Team.
-- **xiaqia**: Member of the CR 2.0/3.0 Dev Team.
-- **zetsubots**: Member of the CR 3.0 Dev Team.
-- **.kiibo**: Member of the CR 3.0 Dev Team.
+
+### Seed of Light Project Team
+- liltdog9510: Member of the SoLP Dev Team.
+- soetri: Member of the SoLP Dev Team.
+
+### Community Rulebook Team
+- altidiya: Member of the CR 2.0 Dev Team.
+- arbitrary_crow_execution: Member of the CR 2.0/3.0 Dev Team.
+- beautifuldemise: Member of the CR 3.0 Dev Team and Roll20 Sheet Dev.
+- blossomingcrow: Member of the CR 3.0 Dev Team.
+- chromaticmuse: Member of the CR 1.0 Dev Team.
+- cowts: Member of the CR 1.0/2.0 Dev Team, creator of the Google Sheet Version English to 1.3.
+- derpete: Member of the CR 1.0 Dev Team.
+- enzo1770: Member CR 1.0/2.0 Dev Team.
+- fetlach: Designer of the Community Rulebook logo.
+- helloing0119: Original creator of the Korean Rulebook [X link]
+- kreif: Member of the CR 2.0/3.0 Dev Team.
+- mori____: Member of the CR 2.0/3.0 Dev Team.
+- nonamerce: Member of the CR 3.0 Dev Team.
+- punibird: Translator from Korean to English of the Rulebook [X link] and Roll20 Sheet Dev
+- saviorgaming: Member of the CR 2.0/3.0 Dev Team.
+- suleiman02: Member of the CR 3.0 Dev Team.
+- sky______: Member of the CR 3.0 Dev Team.
+- snarkmcclark: Member of the CR 2.0/3.0 Dev Team.
+- xiaqia: Member of the CR 2.0/3.0 Dev Team.
+- zetsubots: Member of the CR 3.0 Dev Team.
+- .kiibo: Member of the CR 3.0 Dev Team.
